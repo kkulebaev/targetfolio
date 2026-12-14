@@ -2,7 +2,7 @@
   {
     "code": "IMOEX",
     "name": "Индекс МосБиржи",
-    "fetchedAt": "2026-12-04",
+    "fetchedAt": "2026-12-14",
     "constituents": [
       {
         "ticker": "AFKS",
@@ -10,7 +10,7 @@
       },
       {
         "ticker": "AFLT",
-        "weight": 0.46
+        "weight": 0.49
       },
       {
         "ticker": "ALRS",
@@ -18,23 +18,23 @@
       },
       {
         "ticker": "BSPB",
-        "weight": 0.39
+        "weight": 0.4
       },
       {
         "ticker": "CBOM",
-        "weight": 0.95
+        "weight": 0.93
       },
       {
         "ticker": "CHMF",
-        "weight": 0.8
+        "weight": 0.81
       },
       {
         "ticker": "CNRU",
-        "weight": 0.45
+        "weight": 0.47
       },
       {
         "ticker": "DOMRF",
-        "weight": 0.68
+        "weight": 0.69
       },
       {
         "ticker": "ENPG",
@@ -42,35 +42,35 @@
       },
       {
         "ticker": "FLOT",
-        "weight": 0.37
+        "weight": 0.36
       },
       {
         "ticker": "GAZP",
-        "weight": 9.31
+        "weight": 9.42
       },
       {
         "ticker": "GMKN",
-        "weight": 3.8
+        "weight": 3.84
       },
       {
         "ticker": "HEAD",
-        "weight": 1.1
+        "weight": 1.11
       },
       {
         "ticker": "IRAO",
-        "weight": 0.96
+        "weight": 1.01
       },
       {
         "ticker": "LKOH",
-        "weight": 17.81
+        "weight": 16.71
       },
       {
         "ticker": "MAGN",
-        "weight": 0.47
+        "weight": 0.46
       },
       {
         "ticker": "MDMG",
-        "weight": 0.39
+        "weight": 0.4
       },
       {
         "ticker": "MOEX",
@@ -78,7 +78,7 @@
       },
       {
         "ticker": "MTSS",
-        "weight": 0.96
+        "weight": 0.98
       },
       {
         "ticker": "NLMK",
@@ -86,27 +86,27 @@
       },
       {
         "ticker": "NVTK",
-        "weight": 4.31
+        "weight": 4.4
       },
       {
         "ticker": "OZON",
-        "weight": 3.3
+        "weight": 3.37
       },
       {
         "ticker": "PHOR",
-        "weight": 0.68
+        "weight": 0.67
       },
       {
         "ticker": "PLZL",
-        "weight": 2.1
+        "weight": 1.91
       },
       {
         "ticker": "POSI",
-        "weight": 0.45
+        "weight": 0.44
       },
       {
         "ticker": "RAGR",
-        "weight": 0.23
+        "weight": 0.22
       },
       {
         "ticker": "RENI",
@@ -114,7 +114,7 @@
       },
       {
         "ticker": "ROSN",
-        "weight": 2.61
+        "weight": 2.72
       },
       {
         "ticker": "RTKM",
@@ -122,23 +122,23 @@
       },
       {
         "ticker": "RUAL",
-        "weight": 0.69
+        "weight": 0.73
       },
       {
         "ticker": "SBER",
-        "weight": 12.42
+        "weight": 12.35
       },
       {
         "ticker": "SBERP",
-        "weight": 2.4
+        "weight": 2.39
       },
       {
         "ticker": "SNGS",
-        "weight": 1.67
+        "weight": 1.75
       },
       {
         "ticker": "SNGSP",
-        "weight": 2.05
+        "weight": 2.13
       },
       {
         "ticker": "SVCB",
@@ -146,15 +146,15 @@
       },
       {
         "ticker": "T",
-        "weight": 5.41
+        "weight": 5.56
       },
       {
         "ticker": "TATN",
-        "weight": 5.01
+        "weight": 5.11
       },
       {
         "ticker": "TATNP",
-        "weight": 1.09
+        "weight": 1.1
       },
       {
         "ticker": "TRNFP",
@@ -162,42 +162,42 @@
       },
       {
         "ticker": "UGLD",
-        "weight": 0.26
+        "weight": 0.25
       },
       {
         "ticker": "VKCO",
-        "weight": 0.39
+        "weight": 0.44
       },
       {
         "ticker": "VTBR",
-        "weight": 2.51
+        "weight": 2.54
       },
       {
         "ticker": "X5",
-        "weight": 3.19
+        "weight": 2.84
       },
       {
         "ticker": "YDEX",
-        "weight": 5.51
+        "weight": 6.12
       }
     ]
   },
   {
     "code": "MOEXBC",
     "name": "Индекс голубых фишек",
-    "fetchedAt": "2026-12-04",
+    "fetchedAt": "2026-12-14",
     "constituents": [
       {
         "ticker": "GAZP",
-        "weight": 12.59
+        "weight": 12.74
       },
       {
         "ticker": "GMKN",
-        "weight": 5.14
+        "weight": 5.2
       },
       {
         "ticker": "LKOH",
-        "weight": 17.71
+        "weight": 16.62
       },
       {
         "ticker": "MOEX",
@@ -205,66 +205,66 @@
       },
       {
         "ticker": "NVTK",
-        "weight": 5.83
+        "weight": 5.96
       },
       {
         "ticker": "OZON",
-        "weight": 4.47
+        "weight": 4.56
       },
       {
         "ticker": "PLZL",
-        "weight": 2.85
+        "weight": 2.59
       },
       {
         "ticker": "ROSN",
-        "weight": 3.54
+        "weight": 3.69
       },
       {
         "ticker": "SBER",
-        "weight": 14.74
+        "weight": 14.65
       },
       {
         "ticker": "SNGS",
-        "weight": 2.26
+        "weight": 2.37
       },
       {
         "ticker": "T",
-        "weight": 7.32
+        "weight": 7.53
       },
       {
         "ticker": "TATN",
-        "weight": 6.78
+        "weight": 6.92
       },
       {
         "ticker": "VTBR",
-        "weight": 3.39
+        "weight": 3.44
       },
       {
         "ticker": "X5",
-        "weight": 4.31
+        "weight": 3.85
       },
       {
         "ticker": "YDEX",
-        "weight": 7.46
+        "weight": 8.28
       }
     ]
   },
   {
     "code": "MOEXBMI",
     "name": "Индекс широкого рынка",
-    "fetchedAt": "2026-12-04",
+    "fetchedAt": "2026-12-14",
     "constituents": [
       {
         "ticker": "AFKS",
-        "weight": 0.24
+        "weight": 0.23
       },
       {
         "ticker": "AFLT",
-        "weight": 0.42
+        "weight": 0.44
       },
       {
         "ticker": "AKRN",
-        "weight": 0.46
+        "weight": 0.47
       },
       {
         "ticker": "ALRS",
@@ -280,15 +280,15 @@
       },
       {
         "ticker": "ASTR",
-        "weight": 0.11
+        "weight": 0.1
       },
       {
         "ticker": "BANEP",
-        "weight": 0.18
+        "weight": 0.19
       },
       {
         "ticker": "BAZA",
-        "weight": 0.06
+        "weight": 0.07
       },
       {
         "ticker": "BELU",
@@ -296,7 +296,7 @@
       },
       {
         "ticker": "BSPB",
-        "weight": 0.35
+        "weight": 0.36
       },
       {
         "ticker": "BTBR",
@@ -304,15 +304,15 @@
       },
       {
         "ticker": "CBOM",
-        "weight": 0.86
+        "weight": 0.85
       },
       {
         "ticker": "CHMF",
-        "weight": 0.72
+        "weight": 0.74
       },
       {
         "ticker": "CNRU",
-        "weight": 0.4
+        "weight": 0.43
       },
       {
         "ticker": "DATA",
@@ -324,7 +324,7 @@
       },
       {
         "ticker": "DOMRF",
-        "weight": 0.61
+        "weight": 0.63
       },
       {
         "ticker": "ELFV",
@@ -340,7 +340,7 @@
       },
       {
         "ticker": "FEES",
-        "weight": 0.16
+        "weight": 0.17
       },
       {
         "ticker": "FESH",
@@ -348,15 +348,15 @@
       },
       {
         "ticker": "FIXR",
-        "weight": 0.16
+        "weight": 0.17
       },
       {
         "ticker": "FLOT",
-        "weight": 0.33
+        "weight": 0.32
       },
       {
         "ticker": "GAZP",
-        "weight": 8.41
+        "weight": 8.52
       },
       {
         "ticker": "GEMC",
@@ -368,27 +368,27 @@
       },
       {
         "ticker": "GMKN",
-        "weight": 3.43
+        "weight": 3.47
       },
       {
         "ticker": "HEAD",
-        "weight": 0.99
+        "weight": 1
       },
       {
         "ticker": "HYDR",
-        "weight": 0.21
+        "weight": 0.22
       },
       {
         "ticker": "IRAO",
-        "weight": 0.87
+        "weight": 0.91
       },
       {
         "ticker": "LENT",
-        "weight": 0.33
+        "weight": 0.34
       },
       {
         "ticker": "LKOH",
-        "weight": 17.79
+        "weight": 16.71
       },
       {
         "ticker": "LSNGP",
@@ -396,7 +396,7 @@
       },
       {
         "ticker": "LSRG",
-        "weight": 0.21
+        "weight": 0.23
       },
       {
         "ticker": "MAGN",
@@ -412,7 +412,7 @@
       },
       {
         "ticker": "MGNT",
-        "weight": 0.29
+        "weight": 0.31
       },
       {
         "ticker": "MOEX",
@@ -424,7 +424,7 @@
       },
       {
         "ticker": "MRKP",
-        "weight": 0.19
+        "weight": 0.2
       },
       {
         "ticker": "MRKU",
@@ -432,7 +432,7 @@
       },
       {
         "ticker": "MRKV",
-        "weight": 0.12
+        "weight": 0.13
       },
       {
         "ticker": "MRKZ",
@@ -448,7 +448,7 @@
       },
       {
         "ticker": "MTLR",
-        "weight": 0.06
+        "weight": 0.07
       },
       {
         "ticker": "MTLRP",
@@ -456,7 +456,7 @@
       },
       {
         "ticker": "MTSS",
-        "weight": 0.87
+        "weight": 0.89
       },
       {
         "ticker": "NKHP",
@@ -464,11 +464,11 @@
       },
       {
         "ticker": "NKNCP",
-        "weight": 0.09
+        "weight": 0.08
       },
       {
         "ticker": "NLMK",
-        "weight": 0.64
+        "weight": 0.65
       },
       {
         "ticker": "NMTP",
@@ -476,7 +476,7 @@
       },
       {
         "ticker": "NVTK",
-        "weight": 3.89
+        "weight": 3.98
       },
       {
         "ticker": "OGKB",
@@ -484,7 +484,7 @@
       },
       {
         "ticker": "OZON",
-        "weight": 2.98
+        "weight": 3.05
       },
       {
         "ticker": "OZPH",
@@ -492,15 +492,15 @@
       },
       {
         "ticker": "PHOR",
-        "weight": 0.62
+        "weight": 0.6
       },
       {
         "ticker": "PLZL",
-        "weight": 1.9
+        "weight": 1.73
       },
       {
         "ticker": "POSI",
-        "weight": 0.41
+        "weight": 0.4
       },
       {
         "ticker": "PRMD",
@@ -520,15 +520,15 @@
       },
       {
         "ticker": "RNFT",
-        "weight": 0.08
+        "weight": 0.09
       },
       {
         "ticker": "ROSN",
-        "weight": 2.36
+        "weight": 2.46
       },
       {
         "ticker": "RTKM",
-        "weight": 0.43
+        "weight": 0.44
       },
       {
         "ticker": "RTKMP",
@@ -536,19 +536,19 @@
       },
       {
         "ticker": "RUAL",
-        "weight": 0.62
+        "weight": 0.66
       },
       {
         "ticker": "SBER",
-        "weight": 12.41
+        "weight": 12.34
       },
       {
         "ticker": "SBERP",
-        "weight": 2.4
+        "weight": 2.39
       },
       {
         "ticker": "SELG",
-        "weight": 0.14
+        "weight": 0.13
       },
       {
         "ticker": "SFIN",
@@ -560,19 +560,19 @@
       },
       {
         "ticker": "SMLT",
-        "weight": 0.09
+        "weight": 0.07
       },
       {
         "ticker": "SNGS",
-        "weight": 1.51
+        "weight": 1.58
       },
       {
         "ticker": "SNGSP",
-        "weight": 1.85
+        "weight": 1.93
       },
       {
         "ticker": "SOFL",
-        "weight": 0.05
+        "weight": 0.07
       },
       {
         "ticker": "SPBE",
@@ -588,15 +588,15 @@
       },
       {
         "ticker": "T",
-        "weight": 4.89
+        "weight": 5.03
       },
       {
         "ticker": "TATN",
-        "weight": 4.53
+        "weight": 4.62
       },
       {
         "ticker": "TATNP",
-        "weight": 0.98
+        "weight": 1
       },
       {
         "ticker": "TGKA",
@@ -612,7 +612,7 @@
       },
       {
         "ticker": "UGLD",
-        "weight": 0.24
+        "weight": 0.23
       },
       {
         "ticker": "UPRO",
@@ -624,11 +624,11 @@
       },
       {
         "ticker": "VKCO",
-        "weight": 0.36
+        "weight": 0.4
       },
       {
         "ticker": "VSEH",
-        "weight": 0.09
+        "weight": 0.08
       },
       {
         "ticker": "VSMO",
@@ -636,7 +636,7 @@
       },
       {
         "ticker": "VTBR",
-        "weight": 2.27
+        "weight": 2.3
       },
       {
         "ticker": "WUSH",
@@ -644,11 +644,11 @@
       },
       {
         "ticker": "X5",
-        "weight": 2.88
+        "weight": 2.57
       },
       {
         "ticker": "YDEX",
-        "weight": 4.99
+        "weight": 5.53
       },
       {
         "ticker": "ZAYM",
