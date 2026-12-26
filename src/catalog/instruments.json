@@ -248,14 +248,6 @@
     "currency": "rub"
   },
   {
-    "ticker": "EUTR",
-    "name": "ЕвроТранс",
-    "lotSize": 1,
-    "price": 1.85,
-    "figi": "TCS00A1002V2",
-    "currency": "rub"
-  },
-  {
     "ticker": "FEES",
     "name": "ФСК Россети",
     "lotSize": 10000,
